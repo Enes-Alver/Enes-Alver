@@ -13,6 +13,10 @@ Sensör füzyonu, gömülü sistemler ve ileri düzey kontrol algoritmaları üz
 *   **Donanım:** Pixhawk, Jetson Orin Nano ve mikrodenetleyicilerle haşır neşirim.
 *   **Mekanik:** Solidworks'e hakimim ve modellediğim ürünleri katmanlı üretim teknolojileri (3D Printing) ile prototipleme süreçlerinde kullanıyorum.
 
+### 💻 Projelerim
+*   **[ChessMaster](https://github.com/Enes-Alver/ChessMaster):** Tarayıcıda oynanan satranç oyunu. [Oyna](https://enes-alver.github.io/ChessMaster/)
+*   **[Aim Trainer Pro](https://github.com/Enes-Alver/Aim-Trainer):** FPS oyuncuları için nişan antrenmanı. [Oyna](https://enes-alver.github.io/Aim-Trainer/)
+
 ### 🎯 Kariyer Hedefim
 Gözümü kararttım, rotam belli: **ASELSAN** başta olmak üzere Türk Savunma Sanayii'nde kritik projelerde yer almak ve milli teknolojinin bir parçası olmak.
 
