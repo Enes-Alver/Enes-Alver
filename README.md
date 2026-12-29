@@ -27,9 +27,6 @@ Tarayıcıda oynanan iki küçük oyunum da var: [ChessMaster](https://github.co
 ### 🎯 Kariyer Hedefim
 Gözümü kararttım, rotam belli: **ASELSAN** başta olmak üzere Türk Savunma Sanayii'nde kritik projelerde yer almak ve milli teknolojinin bir parçası olmak.
 
-### 🎮 Mesai Dışı
-Kodlardan kafayı kaldırınca beni **Valorant**, **LoL** veya **Counter-Strike** arenalarında bulabilirsin. Rekabetçi ruhum hem terminalde hem de oyunda hep devrede.
-
 ---
 
 📫 **Bana Ulaş:**
