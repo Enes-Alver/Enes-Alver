@@ -19,7 +19,7 @@ Afyon Kocatepe Üniversitesi'nde Elektrik-Elektronik Mühendisliği 3. sınıf �
 - **Mekanik:** SolidWorks, 3D baskı
 
 ### Kariyer Hedefim
-Gözümü kararttım, rotam belli: **ASELSAN** başta olmak üzere Türk Savunma Sanayii'nde kritik projelerde yer almak ve milli teknolojinin bir parçası olmak.
+Güç elektroniği, gömülü sistemler ve haberleşme alanlarında ilerlemek istiyorum. Devresinden kartına, yazılımından testine kadar baştan sona içinde olduğum projeler geliştirmeyi hedefliyorum.
 
 ### İletişim
 [LinkedIn](https://www.linkedin.com/in/enesalver) · [enesalver28@gmail.com](mailto:enesalver28@gmail.com) · [aquateam.com.tr](http://aquateam.com.tr)
